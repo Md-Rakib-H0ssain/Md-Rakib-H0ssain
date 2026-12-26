@@ -1,6 +1,6 @@
 <div align="center">
 
-👋 Hi, I'm Md Rakib H0ssain
+👋 Hi, I'm Md Rakib Hossain
 🛡️ Cybersecurity Specialist · Bug Bounty Hunter · Penetration Tester
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FF41&center=true&vCenter=true&width=700&lines=Cybersecurity+Specialist;Bug+Bounty+Hunter;VAPT+%7C+Web+Application+Security;WordPress+Malware+Removal" alt="Typing SVG" />
 
@@ -15,7 +15,6 @@
 🌐 Specialising in Web Application Security, VAPT, and WordPress Security
 🎯 Focused on IDOR, Broken Access Control, XSS, SQL Injection, and authentication flaws
 🐧 Daily-driving Kali Linux for security testing and research
-🇧🇩 From Bangladesh, currently living in Saudi Arabia 🇸🇦
 🤝 Open to cybersecurity opportunities, penetration testing engagements, and security research collaborations
 ⚖️ I test only with permission and on authorized bug bounty programs
 🎯 Current Focus
