@@ -1,28 +1,79 @@
 <div align="center">
-Md Rakib Hossain
-Cybersecurity Specialist · Bug Bounty Hunter · Penetration Tester
-I find weaknesses before attackers do — then help fix them.
+👋 Hi, I'm Md Rakib Hossain
+🛡️ Cybersecurity Specialist · Bug Bounty Hunter · Penetration Tester
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FF41&center=true&vCenter=true&width=700&lines=Cybersecurity+Specialist;Bug+Bounty+Hunter;VAPT+%7C+Web+Application+Security;WordPress+Malware+Removal" alt="Typing SVG" />
+"I find weaknesses before attackers do — then help fix them."
+<img src="https://komarev.com/ghpvc/?username=Md-Rakib-H0ssain&label=Profile%20Views&color=00ff41&style=flat" alt="Profile Views" />
 </div>
 
-About Me
-I am a cybersecurity specialist focused on web application security. I test websites only with permission and hunt vulnerabilities on authorized bug bounty programs. My work includes VAPT, manual security testing, and WordPress malware removal, with clear reports that explain the impact and how to fix each issue.
-What I Do
-Website Security Testing — manual testing for security weaknesses
-VAPT — Vulnerability Assessment & Penetration Testing
-Vulnerability Assessment — finding, verifying, and reporting issues with impact
-Penetration Testing — authorized testing with clear scope
-Bug Bounty Hunting — responsible disclosure on authorized programs
-WordPress Malware Removal — cleaning infected sites and hardening them
-OSINT — open-source intelligence research
-Focus Areas
-IDOR · Broken Access Control · XSS · SQL Injection · Authentication Flaws · Web Application Security
-Tools
-Burp Suite · Kali Linux · Nmap · Wireshark · Python · Bash
-Currently Learning
+🛡️ About Me
+🔍 Cybersecurity Specialist & Bug Bounty Hunter focused on finding and responsibly reporting security vulnerabilities
+🌐 Specialising in Web Application Security, VAPT, and WordPress Security
+🎯 Focused on IDOR, Broken Access Control, XSS, SQL Injection, and authentication flaws
+🐧 Daily-driving Kali Linux for security testing and research
+🤝 Open to cybersecurity opportunities, penetration testing engagements, and security research collaborations
+⚖️ I test only with permission and on authorized bug bounty programs
+🎯 Current Focus
+🔭 Hunting vulnerabilities on authorized bug bounty programs
+🛡️ Improving my VAPT and manual web application testing skills
+📚 Learning Advanced Web Security and AWS Cloud Security
+🧹 Helping website owners recover from WordPress malware infections
+
+🔭 What I Do
+Service
+Details
+🌐 Website Security Testing
+Manual testing of websites for security weaknesses
+🛡️ VAPT
+Vulnerability Assessment & Penetration Testing
+🔍 Vulnerability Assessment
+Finding, verifying, and reporting vulnerabilities with impact
+🎯 Penetration Testing
+Authorized testing with clear scope and reporting
+🐛 Bug Bounty Hunting
+Responsible disclosure on authorized programs
+🧹 WordPress Malware Removal
+Cleaning infected WordPress websites and hardening them
+🕵️ OSINT
+Open-source intelligence research
+
+🔧 Tech Arsenal
+<div align="center">
+!Burp Suite
+!Kali Linux
+!Nmap
+!Wireshark
+!Linux
+!Python
+!Bash
+</div>
+Category
+Stack & Skills
+Core Skills
+Bug Bounty Hunting · VAPT · Web Application Security
+Expertise
+IDOR · Broken Access Control · XSS · SQL Injection · Authentication Flaws
+Offensive Tools
+Burp Suite · Nmap · Wireshark · Kali Linux
+Operating Systems
+Kali Linux · Linux · Windows
+Scripting
+Python · Bash
+Reporting
+Vulnerability verification · Impact analysis · Clear remediation guidance
+
+🌱 Currently Learning
 Advanced Web Application Security
 Bug Bounty Hunting
 AWS Cloud Security
 
+📊 GitHub Stats
 <div align="center">
-Open to cybersecurity opportunities and penetration testing engagements.
+<img src="https://github-readme-stats.vercel.app/api?username=Md-Rakib-H0ssain&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0d1117&title_color=00ff41&icon_color=00ff41&text_color=ffffff" alt="GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Md-Rakib-H0ssain&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0d1117&title_color=00ff41&text_color=ffffff" alt="Top Languages" />
+<img src="https://streak-stats.demolab.com/?user=Md-Rakib-H0ssain&theme=dark&hide_border=true&background=0d1117&stroke=00ff41&ring=00ff41&fire=00ff41&currStreakLabel=00ff41" alt="GitHub Streak" />
+</div>
+
+<div align="center">
+Stay curious. Happy hunting. 🎯
 </div>
