@@ -43,6 +43,7 @@
 | 🐛 **Bug Bounty Hunting** | Responsible disclosure on authorized programs |
 | 🧹 **WordPress Malware Removal** | Cleaning infected WordPress websites and hardening them |
 | 🕵️ **OSINT** | Open-source intelligence research |
+| 🌐 **Network Testing** | Testing network services and configurations for security weaknesses |
 
 ---
 
